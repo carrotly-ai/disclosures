@@ -56,11 +56,11 @@
     "test:canary": "bun --no-env-file run build && node scripts/source-canary.mjs"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "1.32.2",
+    "@modelcontextprotocol/sdk": "1.32.3",
     "zod": "4.6.7"
   },
   "devDependencies": {
     "@types/node": "18.19.130",
-    "typescript": "7.0.2"
+    "typescript": "7.1.2"
   }
 }
